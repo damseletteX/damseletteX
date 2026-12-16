@@ -1,4 +1,4 @@
-<h3>AI and Software Engineering student pivoting toward MLOps and DevOps. Experienced in Linux system configuration, automated CI/CD pipelines, and deploying computer vision models on edge hardware. Focused on bridging machine learning workflows with reliable, reproducible infrastructure.</h3>
+<h3>AI student. Experienced in Linux system configuration, automated CI/CD pipelines, and deploying computer vision models (inc. on edge hardware). Focused on bridging machine learning workflows with reliable, reproducible infrastructure, data analysis.</h3>
 
 <h3 align="center">Languages & Scripting:</h3>
 <p align="center">
