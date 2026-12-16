@@ -5,6 +5,9 @@
   <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a>
   <a href="https://isocpp.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a>
   <a href="https://www.gnu.org/software/bash/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bash/bash-original.svg" alt="bash" width="40" height="40"/> </a>
+  <a href="https://www.postgresql.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" alt="postgresql" width="40" height="40"/> </a>
+  <a href="https://www.sqlite.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/sqlite/sqlite-original.svg" alt="sqlite" width="40" height="40"/> </a>
+  <a href="https://www.w3.org/TR/sparql11-query/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/rdf/rdf-original.svg" alt="sparql" width="40" height="40"/> </a>
 </p>
 
 <h3 align="center">DevOps, Infrastructure & Testing:</h3>
@@ -40,4 +43,4 @@
   <li><b>Documentation & Reproducibility:</b> Strong focus on automated testing, clean version control, and self-documenting pipelines.</li>
 </ul>
 
-<h4 align="center">Open to DevOps, MLOps, and Computer Vision Engineering opportunities. Reach out at <a href="mailto:Al.Harbar@proton.me">Al.Harbar@proton.me</a></h4>
+<h4 align="center">Open to work or volunteer projects opportunities. Reach out at <a href="mailto:Al.Harbar@proton.me">Al.Harbar@proton.me</a></h4>
