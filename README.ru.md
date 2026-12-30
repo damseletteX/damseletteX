@@ -29,17 +29,24 @@
   <a href="https://cmake.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cmake/cmake-original.svg" alt="cmake" width="40" height="40"/> </a>
 </p>
 
-<h3 align="center">Развёртывание моделей машинного обучения:</h3>
+<h3 align="center">Машинное обучение и развертывание моделей:</h3>
 <p align="center">
+    <a href="https://pandas.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/pandas/pandas-original.svg" alt="pandas" width="40" height="40"/> </a>
   <a href="https://www.tensorflow.org" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tensorflow/tensorflow-icon.svg" alt="tensorflow" width="40" height="40"/> </a>
   <a href="https://opencv.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/opencv/opencv-icon.svg" alt="opencv" width="40" height="40"/> </a>
   <a href="https://www.raspberrypi.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/raspberrypi/raspberrypi-original.svg" alt="raspberrypi" width="40" height="40"/> </a>
 
 <h3 align="center">Владение языками:</h3>
 <p align="center">
-  <a href="https://en.wikipedia.org/wiki/United_Kingdom" title="Английский">\&#x1F1EC;\&#x1F1E7;\</a>
-  <a href="https://en.wikipedia.org/wiki/Spain" title="Испанский">\&#x1F1EA;\&#x1F1F8;\</a>
-  <a href="https://en.wikipedia.org/wiki/Russia" title="Русский">\&#x1F1F7;\&#x1F1FA;\</a>
+  <a href="https://en.wikipedia.org/wiki/United_Kingdom" title="Английский">
+    <img src="https://flagcdn.com/w40/gb.png" alt="English" height="24"/>
+  </a>
+  <a href="https://en.wikipedia.org/wiki/Spain" title="Испанский">
+    <img src="https://flagcdn.com/w40/es.png" alt="Español" height="24"/>
+  </a>
+  <a href="https://en.wikipedia.org/wiki/Russia" title="Русский">
+    <img src="https://flagcdn.com/w40/ru.png" alt="Русский" height="24"/>
+  </a>
 </p>
 
 <h3 align="center">Ключевые компетенции:</h3>
